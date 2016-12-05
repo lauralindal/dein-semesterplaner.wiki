@@ -1,1 +1,1 @@
-Dein-Semesterplaner - Project by HTW Berlin - Initiated by Tanja Cerri, Sarah Ganter & Laura Laugwitz
+Dein-Semesterplaner - Project by HTW Berlin - Initiated by Tanja C., Sarah G. & Laura L.
