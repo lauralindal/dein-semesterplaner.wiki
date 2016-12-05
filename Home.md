@@ -1,1 +1,1 @@
-# **Welcome to the dein-semesterplaner wiki!**
+# **Welcome to dein-semesterplaner wiki!**
