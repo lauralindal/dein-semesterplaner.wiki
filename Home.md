@@ -1,3 +1,4 @@
 # **Welcome to dein-semesterplaner wiki!**
 ## Technical documentation
-This wiki contains the technical information of this project.
+This wiki contains the technical information and current status of this project.
+
