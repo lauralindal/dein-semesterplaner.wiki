@@ -7,7 +7,7 @@ This wiki contains the technical information and current status of this project.
 Via webpack, a module bundler tool, the app is build from application.js. 
 Here the first component is rendered.
 
-> ReactDOM.render(<Home />, document.getElementById('home'));
+    ReactDOM.render(<Home />, document.getElementById('home'));
 
 The Home-Component is the startpoint of the app and contains all the logic.
 
