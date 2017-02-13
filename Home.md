@@ -2,6 +2,42 @@
 ## Technical documentation
 This wiki contains the technical information and current status of this project.
 
+For the prototype we work with mock-data saved in three different json-files.
+
+Moduleplan.json provides us with general information about all modules offered by the degree-program “Informatik und Wirtschaft”. Each module has a specific id, title,description, credit points and an allocated semester in which the student should take the module.
+
+    {
+      "degree_course": {
+        "title": "fiw",
+        "max_creditpoints": 180,
+        "modules": [
+          {
+            "id": 1,
+            "title": "Programmierung 1",
+            "description": "Kara",
+            "cp": 6,
+            "prerequisite": false,
+            "recommended_semester": 1
+          },
+
+Users.json contains the data of three students, including name, matriculation-date and matriculation-number. Most importantly, it holds the module status (see glossar) for each module described in moduleplan.json. This is essential for displaying the correct course status in our app.
+
+    {
+      "students":[
+        {
+          "id": 1,
+          "name": "Sarah",
+          "matriculation_number": 540000,
+          "matriculation_date": "1.4.2015",
+          "password": "password",
+          "tracked_modules": [
+            {
+              "module_id": 1,
+              "status": "completed"
+            },
+ 
+Coursedata.json gives us the course information for a specific semester (Winterterm 2016/17). Courses pertaining to each module in the degree-programm have a specific time, format, lecturer and location. We display some of this information in the course schedule after the student selects a module for the upcoming semester.
+
 - Describe Components (chart)
 
 Via webpack, a module bundler tool, the app is build from application.js. 
@@ -9,7 +45,8 @@ Here the first component is rendered.
 
     ReactDOM.render(<Home />, document.getElementById('home'));
 
-The Home-Component is the startpoint of the app and contains all the logic and all states will be modified here.
+The Home-Component is the startpoint of the app and contains all the logic.
+All states will be modified here.
 
 Used States: isLoggedIn, userModules, popupDismissed, clicked, originalStatus
 
