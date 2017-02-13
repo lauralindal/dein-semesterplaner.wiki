@@ -11,6 +11,8 @@ Here the first component is rendered.
 
 The Home-Component is the startpoint of the app and contains all the logic and all states will be modified here.
 
+Used States: isLoggedIn, userModules, popupDismissed, clicked, originalStatus
+
     constructor(){
         super();
         this.state = {
