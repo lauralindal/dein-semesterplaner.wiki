@@ -4,7 +4,7 @@ This wiki contains the technical information and current status of this project.
 
 For the prototype we work with mock-data saved in three different json-files.
 
-# **Moduleplan.json** provides us with general information about all modules offered by the degree-program “Informatik und Wirtschaft”. Each module has a specific id, title,description, credit points and an allocated semester in which the student should take the module.
+**Moduleplan.json** provides us with general information about all modules offered by the degree-program “Informatik und Wirtschaft”. Each module has a specific id, title,description, credit points and an allocated semester in which the student should take the module.
 
     {
       "degree_course": {
