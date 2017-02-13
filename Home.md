@@ -9,7 +9,22 @@ Here the first component is rendered.
 
     ReactDOM.render(<Home />, document.getElementById('home'));
 
-The Home-Component is the startpoint of the app and contains all the logic.
+The Home-Component is the startpoint of the app and contains all the logic and all states will be modified here.
+
+    constructor(){
+        super();
+        this.state = {
+          isLoggedIn: hoodie.account.isSignedIn(),
+          userModules: users.students[0].tracked_modules,
+          popupDismissed: false,
+          clicked: false,
+          originalStatus: users.students[0].tracked_modules.map((module) => {
+            return module.status;
+          })
+        };
+      };
+
+
 
 
 Src-folder:
