@@ -4,7 +4,7 @@ This wiki contains the technical information and current status of this project.
 
 For the prototype we work with mock-data saved in three different json-files.
 
-Moduleplan.json provides us with general information about all modules offered by the degree-program “Informatik und Wirtschaft”. Each module has a specific id, title,description, credit points and an allocated semester in which the student should take the module.
+**Moduleplan.json** provides us with general information about all modules offered by the degree-program “Informatik und Wirtschaft”. Each module has a specific id, title,description, credit points and an allocated semester in which the student should take the module.
 
     {
       "degree_course": {
@@ -20,7 +20,7 @@ Moduleplan.json provides us with general information about all modules offered b
             "recommended_semester": 1
           },
 
-Users.json contains the data of three students, including name, matriculation-date and matriculation-number. Most importantly, it holds the module status (see glossar) for each module described in moduleplan.json. This is essential for displaying the correct course status in our app.
+**Users.json** contains the data of three students, including name, matriculation-date and matriculation-number. Most importantly, it holds the module status (see glossar) for each module described in moduleplan.json. This is essential for displaying the correct course status in our app.
 
     {
       "students":[
@@ -36,7 +36,7 @@ Users.json contains the data of three students, including name, matriculation-da
               "status": "completed"
             },
  
-Coursedata.json gives us the course information for a specific semester (Winterterm 2016/17). Courses pertaining to each module in the degree-programm have a specific time, format, lecturer and location. We display some of this information in the course schedule after the student selects a module for the upcoming semester.
+**Coursedata.json** gives us the course information for a specific semester (Winterterm 2016/17). Courses pertaining to each module in the degree-programm have a specific time, format, lecturer and location. We display some of this information in the course schedule after the student selects a module for the upcoming semester.
 
       {
       "timetable": {
@@ -56,7 +56,7 @@ Coursedata.json gives us the course information for a specific semester (Wintert
 
 - Describe Components (chart)
 
-Via webpack, a module bundler tool, the app is build from application.js. 
+Via webpack, a module bundler tool, the app is build from **application.js**. 
 Here the first component is rendered.
 
     ReactDOM.render(<Home />, document.getElementById('home'));
