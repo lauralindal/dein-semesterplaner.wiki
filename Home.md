@@ -38,6 +38,22 @@ Users.json contains the data of three students, including name, matriculation-da
  
 Coursedata.json gives us the course information for a specific semester (Winterterm 2016/17). Courses pertaining to each module in the degree-programm have a specific time, format, lecturer and location. We display some of this information in the course schedule after the student selects a module for the upcoming semester.
 
+      {
+      "timetable": {
+        "semester": "SoSe 2017",
+        "lectures": [{
+          "id": 1,
+          "related_module_id": 1,
+          "day": "Montag",
+          "startTime": "9:45",
+          "end-time": "11:15",
+          "course-format": "SL",
+          "course-interval": "wöchentlich",
+          "lecturer": "Freiheit",
+          "location": "WHC 424",
+          "track": "alle"
+        }, 
+
 - Describe Components (chart)
 
 Via webpack, a module bundler tool, the app is build from application.js. 
